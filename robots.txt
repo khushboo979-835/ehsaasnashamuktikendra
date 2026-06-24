@@ -1,0 +1,6 @@
+# Allow all search engines to crawl the entire site
+User-agent: *
+Disallow:
+
+# Sitemap location (optional but recommended)
+Sitemap: https://www.ehsaasnashamuktikendra.com//sitemap.xml

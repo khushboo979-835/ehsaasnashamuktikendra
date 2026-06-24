@@ -1,0 +1,1006 @@
+:root {
+    --primary-color: #007b91;
+    --secondary-color: #7c9f23;
+    --tertiary-color: #fff;
+}
+
+/* ============================================================ */
+body {
+    font-family: 'poppins', serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+    height: 100%;
+}
+
+
+
+/* ============================================================= */
+.hero {
+    position: relative;
+}
+
+.hero img {
+    height: 100vh;
+    object-fit: cover;
+    filter: brightness(65%);
+    transition: transform 6s ease-in-out;
+}
+
+.carousel-item.active img {
+    transform: scale(1.1);
+}
+
+/* Gradient Overlay */
+.carousel-inner::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 123, 145, 0.2));
+    z-index: 2;
+}
+
+/* Hero Overlay Content Wrapper */
+.hero-overlay-content {
+    position: absolute;
+    top: 45%; /* Slightly higher to leave room below */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 95%;
+    max-width: 900px; /* More compact */
+    z-index: 10;
+    text-align: center;
+    padding-top: 100px; /* More space from navbar */
+}
+
+/* ✅ Appointment Section Styling */
+.appointment-section {
+    background-color: #fcfcfc;
+    position: relative;
+    z-index: 5;
+    padding: 80px 0; /* Clear spacing from hero above */
+}
+
+.appointment-form-card {
+    background: rgba(0, 0, 0, 0.75) !important;
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    transition: all 0.3s ease;
+}
+
+.appointment-form-card:hover {
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+.appointment-form-card h3.title {
+    color: #ffffff !important;
+}
+
+.appointment-form-card .form-label {
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.appointment-form-card .form-control,
+.appointment-form-card .form-select {
+    background: #ffffff !important;
+    border: 1px solid #ccc !important;
+    color: #000000 !important;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.appointment-form-card .form-control::placeholder {
+    color: #777 !important;
+}
+
+.appointment-form-card .form-control:focus,
+.appointment-form-card .form-select:focus {
+    border-color: #28a745 !important;
+    box-shadow: 0 0 8px rgba(40, 167, 69, 0.4) !important;
+    background-color: #ffffff !important;
+}
+
+.appointment-form-card .btn-pro {
+    width: 100%;
+    background: linear-gradient(135deg, #28a745, #1e7e34);
+    color: #ffffff !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+}
+
+.appointment-form-card .btn-pro:hover {
+    background: linear-gradient(135deg, #218838, #19692c);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(40, 167, 69, 0.4);
+}
+
+/* Carousel Controls */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    padding: 20px;
+    background-size: 50% 50%;
+    z-index: 4;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ===================================== */
+.head-title h2 {
+    color: black;
+    font-size: 30px;
+    font-weight: 700;
+    /* margin-bottom: 20px */
+    position: relative;
+    display: inline-block;
+}
+
+.head-title span {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    font-weight: 700;
+    /* margin-bottom: 20px; */
+    position: relative;
+    display: inline-block;
+}
+
+@media screen and (max-width: 768px) {
+    .head-title h2 {
+        font-size: 24px;
+    }
+
+    .head-title span {
+        font-size: 2rem;
+    }
+
+}
+
+.text-align {
+    text-align: justify;
+}
+
+/* ===================================================== */
+
+.about-images {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-us img {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    /* max-width: 450px; */
+    z-index: 1;
+    border: 5px solid var(--tertiary-color);
+    border-radius: 10% 50% 50% 10% / 10% 30% 10% 0;
+}
+
+.about-images .overlay-img {
+    position: absolute;
+    bottom: -70px;
+    right: -1px;
+    border-radius: 0 0 50% 50% / 30% 70% 30% 10%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    max-width: 250px;
+    z-index: 2;
+    transform: scale(0.9);
+    border: 5px solid var(--tertiary-color);
+    margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+    .about-images .overlay-img {
+        display: none;
+    }
+
+    .about-images .main-img {
+        border-radius: 0 50% 50% 0 / 50% 50% 0 0;
+    }
+}
+
+/* Animation */
+.animate-img {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeInUp 1s ease forwards;
+}
+
+.overlay-img.animate-img {
+    animation-delay: 0.5s;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ====================================== */
+
+.second-section {
+    padding: 80px 0;
+    background-color: #fff;
+}
+
+.second-section .feature-card {
+    background: var(--primary-color);
+    padding: 40px 25px;
+    border-radius: 20px;
+    transition: all 0.4s ease;
+    text-align: center;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+.second-section .feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 123, 145, 0.2);
+}
+
+@media screen and (max-width: 768px) {
+    .second-section .feature-card {
+        top: 0;
+    }
+
+}
+
+.second-section .feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 110% 110% 30% 30% / 200% 200% 25% 25%;
+    transition: all 0.7s ease-in-out;
+}
+
+.second-section .icon-wrapper {
+    font-size: 40px;
+    color: var(--tertiary-color);
+    background: rgba(255, 255, 255, 0.15);
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+
+/* =================================================== */
+/* Service Section Background */
+.services {
+    background: linear-gradient(rgba(255, 255, 255, 0.9),
+            rgba(255, 255, 255, 0.9)), url('../images/background/1.jpg') no-repeat center center/cover;
+    background-attachment: fixed;
+}
+
+/* Service Card Styling */
+.service-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: linear-gradient(rgba(255, 255, 255, 0.8),
+            rgba(255, 255, 255, 0.8)), url('../images/background/2.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.15);
+    background: linear-gradient(rgba(255, 255, 255, 0.6),
+            rgba(255, 255, 255, 0.6)), url('../images/background/2.jpg') no-repeat;
+    background-size: cover;
+    background-position: top;
+    border-radius: 0 0 10% 10% / 0 0 15% 15%;
+    transition: all 0.7s ease-in-out;
+}
+
+/* Image Wrapper for Overlay */
+.card-img-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.card-img-wrapper img {
+    transition: transform 0.4s ease;
+    width: 100%;
+    height: 200px;
+}
+
+.service-card:hover .card-img-wrapper img {
+    transform: scale(1.1);
+}
+
+/* Overlay Effect */
+.card-overlay {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    transition: bottom 0.4s ease;
+    padding-bottom: 20px;
+}
+
+.service-card:hover .card-overlay {
+    bottom: 0;
+}
+
+.service-card .card-body {
+    text-align: center;
+}
+
+.service-card .card-title {
+    /* font-size: 1.5rem; */
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+/* Overlay Button */
+.btn-overlay {
+    background: var(--primary-color);
+    color: #fff;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.btn-overlay:hover {
+    background: var(--primary-color);
+    color: var(--tertiary-color);
+}
+
+/* ==================================================== */
+
+.list-group-item {
+    border: none;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    background: var(--primary-color);
+    color: var(--tertiary-color);
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* ==================================================== */
+.why-choose .image-1 img {
+    border-radius: 20% 30% 20% 40% / 20% 10% 10% 0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    border: 5px solid var(--tertiary-color);
+}
+
+.why-choose .image-2 img {
+    border-radius: 10% 20% 10% 20% / 20% 10% 20% 0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    border: 5px solid var(--tertiary-color);
+}
+
+/* ==================================================== */
+.faq-section img {
+    border-radius: 10% 20% 10% 20% / 20% 10% 20% 0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    border: 5px solid var(--tertiary-color)
+}
+
+/* ======================================================= */
+
+/* ==================================== */
+
+.breadcrumb-box {
+    background: var(--secondary-color);
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1;
+    padding: 20px 30px;
+    top: 120px;
+}
+
+@media screen and (max-width: 768px) {
+    .breadcrumb-box {
+        top: 90px;
+    }
+
+}
+
+.breadcrumb-box h1 {
+    font-size: 22px;
+    color: var(--tertiary-color);
+}
+
+.breadcrumb-box h1 {
+    font-size: 22px;
+    color: var(--tertiary-color);
+    margin: 0;
+    /* extra spacing hata diya */
+}
+
+.breadcrumb-list {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+
+.breadcrumb-list .breadcrumb-item+.breadcrumb-item::before {
+    content: "/";
+    color: var(--tertiary-color);
+    padding: 0 6px;
+}
+
+.breadcrumb-list .breadcrumb-item a {
+    text-decoration: none;
+    color: var(--tertiary-color);
+    font-weight: 500;
+}
+
+.breadcrumb-list .breadcrumb-item a:hover {
+    text-decoration: underline;
+}
+
+.breadcrumb-list .active {
+    font-weight: 500;
+    color: var(--tertiary-color);
+}
+
+/* ======================================== */
+.text-justify {
+    text-align: justify;
+}
+
+/* ======================================== */
+
+.about img {
+    border-radius: 10% 20% 10% 20% / 20% 10% 20% 0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    border: 5px solid var(--primary-color);
+}
+
+/* ======================================= */
+.mission-vision-motto {
+    background: #eee;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.mission-vision-motto .card {
+    border: none;
+    border-radius: 50%;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.7);
+    text-align: center;
+    background: var(--primary-color);
+    color: var(--tertiary-color);
+    transition: all 0.7s ease-in-out;
+}
+
+.mission-vision-motto .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.15);
+    background: linear-gradient(rgba(255, 255, 255, 0.6),
+            rgba(255, 255, 255, 0.6)), url('../images/background/2.jpg') no-repeat;
+    background-size: cover;
+    background-position: top;
+    border-radius: 0 0 10% 10% / 0 0 15% 15%;
+    transition: all 0.7s ease-in-out;
+    color: black;
+}
+
+.mission-vision-motto .card .card-header {
+    background: var(--secondary-color);
+    color: var(--tertiary-color);
+    border-radius: 10px 10px 0 0;
+    border: none;
+}
+
+/* ====================================== */
+.alcohol img {
+    margin-top: 120px;
+    width: 100%;
+    border-radius: 10%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    border: 5px solid var(--tertiary-color);
+}
+
+/* ======================================== */
+.drugs img {
+    margin-top: 120px;
+    width: 100%;
+    border-radius: 10%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    border: 5px solid var(--tertiary-color);
+}
+
+/* ========================================= */
+.marijuana img {
+    margin-top: 120px;
+    width: 100%;
+    border-radius: 10%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    border: 5px solid var(--tertiary-color);
+}
+
+/* ========================================== */
+.whitener img {
+    margin-top: 120px;
+    width: 100%;
+    border-radius: 10%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    border: 5px solid var(--tertiary-color);
+}
+
+/* ============================================= */
+.heroin img {
+    margin-top: 120px;
+    width: 100%;
+    border-radius: 10%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    border: 5px solid var(--tertiary-color);
+}
+
+/* ============================================ */
+.cocaine img {
+    margin-top: 100px;
+    width: 100%;
+    border-radius: 10%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    border: 5px solid var(--tertiary-color);
+}
+
+/* ============================================ */
+.detox img {
+    margin-top: 100px;
+    width: 100%;
+    border-radius: 10%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    border: 5px solid var(--tertiary-color);
+}
+
+.depression img {
+    margin-top: 100px;
+    width: 100%;
+    border-radius: 10%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    border: 5px solid var(--tertiary-color);
+}
+
+/* ========================================== */
+.mental-health img {
+    margin-top: 100px;
+    width: 100%;
+    border-radius: 10%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    border: 5px solid var(--tertiary-color);
+}
+
+/* =========================================== */
+.about {
+    margin-top: 100px;
+}
+
+/* =========================================== */
+.title {
+    color: var(--primary-color);
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+}
+
+@media screen and (max-width: 768px) {
+    .title {
+        font-size: 1.2rem;
+    }
+
+}
+
+/* =============================================== */
+.sidebar {
+    position: sticky;
+    top: 100px;
+    margin-top: 120px;
+}
+
+@media screen and (max-width: 768px) {
+    .sidebar {
+        margin-top: 20px;
+    }
+
+}
+
+/* ================================================ */
+.contact-details {
+    margin-top: 80px;
+}
+
+.contact-details .card {
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-details .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.contact-details-item-icon {
+    color: #007bff;
+    /* Bootstrap primary color */
+    margin-bottom: 15px;
+}
+
+.contact-details-item-info p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 0;
+}
+
+.contact-details-item-info a {
+    color: #555;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.contact-details-item-info a:hover {
+    color: var(--primary-color);
+}
+
+/* Optional: Fade-in animation on scroll */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.contact-details .col-md-4 {
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+/* Stagger effect */
+.contact-details .col-md-4:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.contact-details .col-md-4:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.contact-details .col-md-4:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+/* ============================================ */
+.book-now {
+    margin-top: 80px;
+}
+
+.book-now .card {
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: #fff;
+}
+
+.book-now .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Form Labels */
+.book-now label.form-label {
+    font-weight: 500;
+    color: #333;
+}
+
+/* Inputs & Select */
+.book-now .form-control,
+.book-now .form-select,
+.book-now textarea {
+    border-radius: 10px;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    transition: all 0.3s ease;
+}
+
+.book-now .form-control:focus,
+.book-now .form-select:focus,
+.book-now textarea:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+/* Submit Button */
+.book-now .btn-primary {
+    border-radius: 10px;
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.book-now .btn-primary:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+
+/* Fade-in animation for card */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.book-now .card {
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+/* Responsive tweaks */
+@media (max-width: 767px) {
+    .book-now .card {
+        padding: 20px;
+    }
+
+    .book-now h3 {
+        font-size: 1.6rem;
+    }
+}
+
+/* ======================================= */
+/* === Professional Button === */
+.btn-pro {
+    position: relative;
+    display: inline-block;
+    padding: 10px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+}
+
+/* Glow Effect on Hover */
+.btn-pro::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.25) 20%, transparent 70%);
+    transform: scale(0);
+    transition: all 0.7s ease-in-out;
+    border-radius: 50%;
+}
+
+.btn-pro:hover::before {
+    transform: scale(1);
+}
+
+/* Text & Background Animation */
+.btn-pro:hover {
+    color: #fff;
+    background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+    box-shadow: 0 6px 20px rgba(0, 198, 255, 0.6);
+    transform: translateY(-3px) scale(1.03);
+    transition: all 0.7s ease-in-out;
+}
+
+/* Click Animation */
+.btn-pro:active {
+    transform: scale(0.95);
+    box-shadow: 0 2px 8px rgba(0, 123, 255, 0.4);
+}
+
+/* HERO CONTACT SECTION */
+
+.hero-contact-wrapper {
+    width: 100%;
+    margin-bottom: 10px;
+    animation: fadeInDown 1.2s ease;
+}
+
+.hero-contact-content {
+    background: transparent;
+    padding: 0;
+    border: none;
+    display: inline-block;
+}
+
+.hero-small-text {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+.hero-main-title {
+    color: #fff !important;
+    font-size: 56px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    text-shadow: 3px 3px 15px rgba(0, 0, 0, 0.8);
+}
+
+.hero-call-text {
+    color: #fff !important;
+    font-size: 32px;
+    font-weight: 800;
+    margin-top: 15px;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+.hero-phone-box {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 45px;
+    background: #5bc0de;
+    color: #fff;
+    font-size: 42px;
+    font-weight: 900;
+    border-radius: 15px;
+    text-decoration: none;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    border: none;
+}
+
+.hero-phone-box:hover {
+    transform: scale(1.05) translateY(-5px);
+    color: #fff;
+    box-shadow: 0 15px 30px rgba(124, 159, 35, 0.4);
+    border-color: #fff;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* APPOINTMENT FORM */
+
+.appointment-glass-card {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 50px;
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+}
+
+.appointment-title {
+    color: #fff;
+    font-size: 40px;
+}
+
+.appointment-subtitle {
+    color: #ddd;
+}
+
+.appointment-glass-card .form-control,
+.appointment-glass-card .form-select {
+    height: 55px;
+    border-radius: 12px;
+}
+
+@media(max-width:768px) {
+    .hero img {
+        height: 60vh;
+    }
+
+    .hero-overlay-content {
+        top: 50%;
+        padding-top: 40px;
+    }
+
+    .hero-main-title {
+        font-size: 28px;
+    }
+
+    .hero-small-text {
+        font-size: 15px;
+    }
+
+    .hero-call-text {
+        font-size: 20px;
+    }
+
+    .hero-phone-box {
+        font-size: 22px;
+        padding: 12px 30px;
+        margin-top: 15px;
+    }
+
+    .appointment-section {
+        margin-top: 0;
+        padding: 40px 10px;
+    }
+
+    .appointment-form-card {
+        padding: 25px 15px !important;
+    }
+}
+
+
+
+
+
+    .hero-card .card {
+        padding: 15px !important;
+    }
+}
